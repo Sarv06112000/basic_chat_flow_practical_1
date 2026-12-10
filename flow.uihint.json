@@ -1,0 +1,10 @@
+{
+  "nodes": {
+    "chat_with_llm": {
+      "variant_0": {
+        "inputs": {},
+        "inputsValue": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+system:
+You are a helpful AI assistant. Answer the user's questions clearly and concisely.
+
+{% for item in chat_history %}
+user:
+{{item.inputs.chat_input}}
+assistant:
+{{item.outputs.chat_output}}
+{% endfor %}
+
+user:
+{{chat_input}}
